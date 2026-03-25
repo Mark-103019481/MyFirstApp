@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MyFirstApp</string>
+    <string name="title">Glen view</string>
+    <string name="artist">Mark_Mansor</string>
+    <string name="source">mark.org.au</string>
+
+</resources>
